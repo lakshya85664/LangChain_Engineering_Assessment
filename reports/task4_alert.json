@@ -1,0 +1,153 @@
+{
+  "before": {
+    "counters": [
+      {
+        "step": "calculator",
+        "outcome": "ok",
+        "count": 1
+      },
+      {
+        "step": "model",
+        "outcome": "ok",
+        "count": 6
+      },
+      {
+        "step": "request",
+        "outcome": "ok",
+        "count": 3
+      },
+      {
+        "step": "retriever",
+        "outcome": "ok",
+        "count": 3
+      },
+      {
+        "step": "search_docs",
+        "outcome": "ok",
+        "count": 3
+      },
+      {
+        "step": "tokens",
+        "outcome": "ok",
+        "count": 6
+      },
+      {
+        "step": "validation",
+        "outcome": "ok",
+        "count": 3
+      }
+    ],
+    "histogram_ms": {
+      "10": 2,
+      "50": 3,
+      "100": 3,
+      "250": 3,
+      "500": 3,
+      "1000": 3,
+      "2500": 3,
+      "5000": 3,
+      "10000": 3,
+      "30000": 3,
+      "inf": 3
+    },
+    "latency_sum_ms": 36.63440000036644,
+    "window_size": 3,
+    "error_rate": 0.0,
+    "alert": {
+      "name": "high_request_error_rate",
+      "threshold": 0.25,
+      "minimum_samples": 4,
+      "firing": false
+    }
+  },
+  "after": {
+    "counters": [
+      {
+        "step": "calculator",
+        "outcome": "error",
+        "count": 3
+      },
+      {
+        "step": "calculator",
+        "outcome": "ok",
+        "count": 1
+      },
+      {
+        "step": "guardrail",
+        "outcome": "rejected",
+        "count": 3
+      },
+      {
+        "step": "model",
+        "outcome": "ok",
+        "count": 9
+      },
+      {
+        "step": "request",
+        "outcome": "error",
+        "count": 3
+      },
+      {
+        "step": "request",
+        "outcome": "ok",
+        "count": 3
+      },
+      {
+        "step": "retriever",
+        "outcome": "ok",
+        "count": 6
+      },
+      {
+        "step": "search_docs",
+        "outcome": "ok",
+        "count": 6
+      },
+      {
+        "step": "tokens",
+        "outcome": "ok",
+        "count": 9
+      },
+      {
+        "step": "validation",
+        "outcome": "ok",
+        "count": 3
+      }
+    ],
+    "histogram_ms": {
+      "10": 5,
+      "50": 6,
+      "100": 6,
+      "250": 6,
+      "500": 6,
+      "1000": 6,
+      "2500": 6,
+      "5000": 6,
+      "10000": 6,
+      "30000": 6,
+      "inf": 6
+    },
+    "latency_sum_ms": 47.59820000072068,
+    "window_size": 6,
+    "error_rate": 0.5,
+    "alert": {
+      "name": "high_request_error_rate",
+      "threshold": 0.25,
+      "minimum_samples": 4,
+      "firing": true
+    }
+  },
+  "faults": [
+    {
+      "code": "INVALID_EXPRESSION",
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726"
+    },
+    {
+      "code": "INVALID_EXPRESSION",
+      "request_id": "970b4903a41c4ea1a3fbacd048953af6"
+    },
+    {
+      "code": "INVALID_EXPRESSION",
+      "request_id": "07aeec029cc7473297aabe04ae1991ec"
+    }
+  ]
+}

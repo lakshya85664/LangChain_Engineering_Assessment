@@ -1,0 +1,26 @@
+# TYPE capstone_operations_total counter
+capstone_operations_total{step="calculator",outcome="error"} 3
+capstone_operations_total{step="calculator",outcome="ok"} 1
+capstone_operations_total{step="guardrail",outcome="rejected"} 3
+capstone_operations_total{step="model",outcome="ok"} 9
+capstone_operations_total{step="request",outcome="error"} 3
+capstone_operations_total{step="request",outcome="ok"} 3
+capstone_operations_total{step="retriever",outcome="ok"} 6
+capstone_operations_total{step="search_docs",outcome="ok"} 6
+capstone_operations_total{step="tokens",outcome="ok"} 9
+capstone_operations_total{step="validation",outcome="ok"} 3
+# TYPE capstone_request_duration_ms histogram
+capstone_request_duration_ms_bucket{le="10"} 5
+capstone_request_duration_ms_bucket{le="50"} 6
+capstone_request_duration_ms_bucket{le="100"} 6
+capstone_request_duration_ms_bucket{le="250"} 6
+capstone_request_duration_ms_bucket{le="500"} 6
+capstone_request_duration_ms_bucket{le="1000"} 6
+capstone_request_duration_ms_bucket{le="2500"} 6
+capstone_request_duration_ms_bucket{le="5000"} 6
+capstone_request_duration_ms_bucket{le="10000"} 6
+capstone_request_duration_ms_bucket{le="30000"} 6
+capstone_request_duration_ms_bucket{le="+Inf"} 6
+capstone_request_duration_ms_count 6
+capstone_request_duration_ms_sum 47.59820000072068
+capstone_alert_firing 1

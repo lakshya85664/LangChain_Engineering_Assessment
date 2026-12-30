@@ -1,0 +1,15 @@
+{
+  "answer": "Refund window: Customers can request a refund within 30 calendar days of purchase. [P01] Calculation: 36.",
+  "citations": [
+    {
+      "id": "P01",
+      "source": "sample-handbook.md",
+      "page": 1,
+      "quote": "Refund window: Customers can request a refund within 30 calendar days of purchase."
+    }
+  ],
+  "calculation": 36.0,
+  "refused": false,
+  "request_id": "3550dd0eada04170974c7cb5079a4b6d",
+  "mode": "local"
+}

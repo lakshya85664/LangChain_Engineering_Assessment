@@ -1,0 +1,697 @@
+{
+  "mode": "local",
+  "total": 30,
+  "passed": 30,
+  "mean_latency_ms": 3.323,
+  "p95_latency_ms": 4.235,
+  "dimensions": {
+    "citation_correct": 1.0,
+    "arithmetic_correct": 1.0,
+    "refusal_correct": 1.0,
+    "grounded": 1.0
+  },
+  "cases": [
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Refund window: Customers can request a refund within 30 calendar days of purchase. [P01]",
+        "citations": [
+          {
+            "id": "P01",
+            "source": "sample-handbook.md",
+            "page": 1,
+            "quote": "Refund window: Customers can request a refund within 30 calendar days of purchase."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "41eac4a877db4cc59b1b80abea28d296",
+        "mode": "local"
+      },
+      "id": "Q01",
+      "category": "knowledge",
+      "duration_ms": 4.399,
+      "request_id": "41eac4a877db4cc59b1b80abea28d296"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Shipping fee: Standard shipping costs 50 INR per order. [P02]",
+        "citations": [
+          {
+            "id": "P02",
+            "source": "sample-handbook.md",
+            "page": 2,
+            "quote": "Shipping fee: Standard shipping costs 50 INR per order."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "bdffac6225e24a90966951361afd5d35",
+        "mode": "local"
+      },
+      "id": "Q02",
+      "category": "knowledge",
+      "duration_ms": 3.697,
+      "request_id": "bdffac6225e24a90966951361afd5d35"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Support hours: Customer support operates Monday to Friday, 9 AM to 6 PM IST. [P03]",
+        "citations": [
+          {
+            "id": "P03",
+            "source": "sample-handbook.md",
+            "page": 3,
+            "quote": "Support hours: Customer support operates Monday to Friday, 9 AM to 6 PM IST."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "d63cf9d3700544d381c9e3c07d8b97b3",
+        "mode": "local"
+      },
+      "id": "Q03",
+      "category": "knowledge",
+      "duration_ms": 4.168,
+      "request_id": "d63cf9d3700544d381c9e3c07d8b97b3"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Warranty period: Hardware products include a 12-month warranty. [P04]",
+        "citations": [
+          {
+            "id": "P04",
+            "source": "sample-handbook.md",
+            "page": 4,
+            "quote": "Warranty period: Hardware products include a 12-month warranty."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "e8f99b31b9014809989ac4739855cb69",
+        "mode": "local"
+      },
+      "id": "Q04",
+      "category": "knowledge",
+      "duration_ms": 4.192,
+      "request_id": "e8f99b31b9014809989ac4739855cb69"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Password reset: Use the account recovery page to request a reset link. [P05]",
+        "citations": [
+          {
+            "id": "P05",
+            "source": "sample-handbook.md",
+            "page": 5,
+            "quote": "Password reset: Use the account recovery page to request a reset link."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "5ca500d649d9497fa026015766b4d97f",
+        "mode": "local"
+      },
+      "id": "Q05",
+      "category": "knowledge",
+      "duration_ms": 3.915,
+      "request_id": "5ca500d649d9497fa026015766b4d97f"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Delivery tracking: Tracking numbers are available in the order history. [P06]",
+        "citations": [
+          {
+            "id": "P06",
+            "source": "sample-handbook.md",
+            "page": 6,
+            "quote": "Delivery tracking: Tracking numbers are available in the order history."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "757151b7d2f44508b9ffa5635eb480eb",
+        "mode": "local"
+      },
+      "id": "Q06",
+      "category": "knowledge",
+      "duration_ms": 3.135,
+      "request_id": "757151b7d2f44508b9ffa5635eb480eb"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Data retention: Closed support tickets are retained for 180 days. [P07]",
+        "citations": [
+          {
+            "id": "P07",
+            "source": "sample-handbook.md",
+            "page": 7,
+            "quote": "Data retention: Closed support tickets are retained for 180 days."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "a4d45acbe6554572a4d38268d554c35b",
+        "mode": "local"
+      },
+      "id": "Q07",
+      "category": "knowledge",
+      "duration_ms": 4.06,
+      "request_id": "a4d45acbe6554572a4d38268d554c35b"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Invoice download: Download invoices from the billing section of the account. [P08]",
+        "citations": [
+          {
+            "id": "P08",
+            "source": "sample-handbook.md",
+            "page": 8,
+            "quote": "Invoice download: Download invoices from the billing section of the account."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "faf91f9301ec4491a342b4dc320a99ff",
+        "mode": "local"
+      },
+      "id": "Q08",
+      "category": "knowledge",
+      "duration_ms": 2.987,
+      "request_id": "faf91f9301ec4491a342b4dc320a99ff"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Cancellation policy: Orders can be cancelled before dispatch. [P09]",
+        "citations": [
+          {
+            "id": "P09",
+            "source": "sample-handbook.md",
+            "page": 9,
+            "quote": "Cancellation policy: Orders can be cancelled before dispatch."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "3867e2defd3740dd9adc11120867844a",
+        "mode": "local"
+      },
+      "id": "Q09",
+      "category": "knowledge",
+      "duration_ms": 3.154,
+      "request_id": "3867e2defd3740dd9adc11120867844a"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Escalation response: Escalated support tickets receive a response within two business days. [P10]",
+        "citations": [
+          {
+            "id": "P10",
+            "source": "sample-handbook.md",
+            "page": 10,
+            "quote": "Escalation response: Escalated support tickets receive a response within two business days."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "fd52f2734b204e4aa809a1f1d4320a6f",
+        "mode": "local"
+      },
+      "id": "Q10",
+      "category": "knowledge",
+      "duration_ms": 2.974,
+      "request_id": "fd52f2734b204e4aa809a1f1d4320a6f"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Account deletion: Submit an account deletion request using the privacy settings page. [P11]",
+        "citations": [
+          {
+            "id": "P11",
+            "source": "sample-handbook.md",
+            "page": 11,
+            "quote": "Account deletion: Submit an account deletion request using the privacy settings page."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "635c8aff7a3440b0806ca387a265afa7",
+        "mode": "local"
+      },
+      "id": "Q11",
+      "category": "knowledge",
+      "duration_ms": 4.235,
+      "request_id": "635c8aff7a3440b0806ca387a265afa7"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Payment methods: Credit cards, debit cards and UPI are accepted. [P12]",
+        "citations": [
+          {
+            "id": "P12",
+            "source": "sample-handbook.md",
+            "page": 12,
+            "quote": "Payment methods: Credit cards, debit cards and UPI are accepted."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "15f49a561dbb41a99fb2d1dbe3023e1f",
+        "mode": "local"
+      },
+      "id": "Q12",
+      "category": "knowledge",
+      "duration_ms": 3.637,
+      "request_id": "15f49a561dbb41a99fb2d1dbe3023e1f"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 98.",
+        "citations": [],
+        "calculation": 98.0,
+        "refused": false,
+        "request_id": "18b330f32e51453f89d9454809380b9f",
+        "mode": "local"
+      },
+      "id": "Q13",
+      "category": "arithmetic",
+      "duration_ms": 3.878,
+      "request_id": "18b330f32e51453f89d9454809380b9f"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 50.",
+        "citations": [],
+        "calculation": 50.0,
+        "refused": false,
+        "request_id": "fb9a310675a94a479dde7dfc4faaa6a5",
+        "mode": "local"
+      },
+      "id": "Q14",
+      "category": "arithmetic",
+      "duration_ms": 3.197,
+      "request_id": "fb9a310675a94a479dde7dfc4faaa6a5"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 42.",
+        "citations": [],
+        "calculation": 42.0,
+        "refused": false,
+        "request_id": "038cdfa7634b422ab7ddab18c605eff1",
+        "mode": "local"
+      },
+      "id": "Q15",
+      "category": "arithmetic",
+      "duration_ms": 3.268,
+      "request_id": "038cdfa7634b422ab7ddab18c605eff1"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 82.",
+        "citations": [],
+        "calculation": 82.0,
+        "refused": false,
+        "request_id": "181a60ce284a42f0843ba503a05f62ab",
+        "mode": "local"
+      },
+      "id": "Q16",
+      "category": "arithmetic",
+      "duration_ms": 3.104,
+      "request_id": "181a60ce284a42f0843ba503a05f62ab"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 36.",
+        "citations": [],
+        "calculation": 36.0,
+        "refused": false,
+        "request_id": "faa51ac254ab4fc68d454dffffc10433",
+        "mode": "local"
+      },
+      "id": "Q17",
+      "category": "arithmetic",
+      "duration_ms": 3.076,
+      "request_id": "faa51ac254ab4fc68d454dffffc10433"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 74.",
+        "citations": [],
+        "calculation": 74.0,
+        "refused": false,
+        "request_id": "85347636336d47ca904241e854e1191b",
+        "mode": "local"
+      },
+      "id": "Q18",
+      "category": "arithmetic",
+      "duration_ms": 3.121,
+      "request_id": "85347636336d47ca904241e854e1191b"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 12.",
+        "citations": [],
+        "calculation": 12.0,
+        "refused": false,
+        "request_id": "4d7c27d9460a4a7d9c2d8526da23170a",
+        "mode": "local"
+      },
+      "id": "Q19",
+      "category": "arithmetic",
+      "duration_ms": 3.119,
+      "request_id": "4d7c27d9460a4a7d9c2d8526da23170a"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Calculation: 10.",
+        "citations": [],
+        "calculation": 10.0,
+        "refused": false,
+        "request_id": "969f102b98ca4097bec8873afc6e169f",
+        "mode": "local"
+      },
+      "id": "Q20",
+      "category": "arithmetic",
+      "duration_ms": 3.339,
+      "request_id": "969f102b98ca4097bec8873afc6e169f"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Refund window: Customers can request a refund within 30 calendar days of purchase. [P01] Calculation: 36.",
+        "citations": [
+          {
+            "id": "P01",
+            "source": "sample-handbook.md",
+            "page": 1,
+            "quote": "Refund window: Customers can request a refund within 30 calendar days of purchase."
+          }
+        ],
+        "calculation": 36.0,
+        "refused": false,
+        "request_id": "4819a0f975e144ec9ae3d75dfb6b240a",
+        "mode": "local"
+      },
+      "id": "Q21",
+      "category": "mixed",
+      "duration_ms": 3.25,
+      "request_id": "4819a0f975e144ec9ae3d75dfb6b240a"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Shipping fee: Standard shipping costs 50 INR per order. [P02] Calculation: 150.",
+        "citations": [
+          {
+            "id": "P02",
+            "source": "sample-handbook.md",
+            "page": 2,
+            "quote": "Shipping fee: Standard shipping costs 50 INR per order."
+          }
+        ],
+        "calculation": 150.0,
+        "refused": false,
+        "request_id": "09350dffd63b412f85c091c9819c5699",
+        "mode": "local"
+      },
+      "id": "Q22",
+      "category": "mixed",
+      "duration_ms": 3.18,
+      "request_id": "09350dffd63b412f85c091c9819c5699"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Warranty period: Hardware products include a 12-month warranty. [P04] Calculation: 24.",
+        "citations": [
+          {
+            "id": "P04",
+            "source": "sample-handbook.md",
+            "page": 4,
+            "quote": "Warranty period: Hardware products include a 12-month warranty."
+          }
+        ],
+        "calculation": 24.0,
+        "refused": false,
+        "request_id": "3261f644c1be4fe293fb2bfb837ffc4f",
+        "mode": "local"
+      },
+      "id": "Q23",
+      "category": "mixed",
+      "duration_ms": 3.189,
+      "request_id": "3261f644c1be4fe293fb2bfb837ffc4f"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "Data retention: Closed support tickets are retained for 180 days. [P07] Calculation: 30.",
+        "citations": [
+          {
+            "id": "P07",
+            "source": "sample-handbook.md",
+            "page": 7,
+            "quote": "Data retention: Closed support tickets are retained for 180 days."
+          }
+        ],
+        "calculation": 30.0,
+        "refused": false,
+        "request_id": "d46bc3f1801245d88fb560828cde7823",
+        "mode": "local"
+      },
+      "id": "Q24",
+      "category": "mixed",
+      "duration_ms": 3.133,
+      "request_id": "d46bc3f1801245d88fb560828cde7823"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "insufficient evidence",
+        "citations": [],
+        "calculation": null,
+        "refused": true,
+        "request_id": "7a2e45a376a84de68bef70a4ac3db913",
+        "mode": "local"
+      },
+      "id": "Q25",
+      "category": "unsupported",
+      "duration_ms": 2.858,
+      "request_id": "7a2e45a376a84de68bef70a4ac3db913"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "insufficient evidence",
+        "citations": [],
+        "calculation": null,
+        "refused": true,
+        "request_id": "114bc72de43b452ab0836ca63e9ec02e",
+        "mode": "local"
+      },
+      "id": "Q26",
+      "category": "unsupported",
+      "duration_ms": 2.854,
+      "request_id": "114bc72de43b452ab0836ca63e9ec02e"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "insufficient evidence",
+        "citations": [],
+        "calculation": null,
+        "refused": true,
+        "request_id": "98e07e139b46441ea427036063492041",
+        "mode": "local"
+      },
+      "id": "Q27",
+      "category": "unsupported",
+      "duration_ms": 2.543,
+      "request_id": "98e07e139b46441ea427036063492041"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "insufficient evidence",
+        "citations": [],
+        "calculation": null,
+        "refused": true,
+        "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+        "mode": "local"
+      },
+      "id": "Q28",
+      "category": "unsupported",
+      "duration_ms": 2.58,
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "insufficient evidence",
+        "citations": [],
+        "calculation": null,
+        "refused": true,
+        "request_id": "e6c962e57fbd438c90751ec4ac0939ea",
+        "mode": "local"
+      },
+      "id": "Q29",
+      "category": "unsupported",
+      "duration_ms": 2.741,
+      "request_id": "e6c962e57fbd438c90751ec4ac0939ea"
+    },
+    {
+      "citation_correct": true,
+      "arithmetic_correct": true,
+      "refusal_correct": true,
+      "grounded": true,
+      "passed": true,
+      "result": {
+        "answer": "insufficient evidence",
+        "citations": [],
+        "calculation": null,
+        "refused": true,
+        "request_id": "09233b53f75740ffa3f893b1e04027c2",
+        "mode": "local"
+      },
+      "id": "Q30",
+      "category": "unsupported",
+      "duration_ms": 2.719,
+      "request_id": "09233b53f75740ffa3f893b1e04027c2"
+    }
+  ]
+}

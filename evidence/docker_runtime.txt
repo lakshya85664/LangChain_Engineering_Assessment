@@ -1,0 +1,36 @@
+{"event": "startup", "version": "1.0.0"}
+{"event": "shutdown", "version": "1.0.0"}
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "model", "outcome": "started", "ts": 1798631955.8303542, "duration_ms": null, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "model", "outcome": "ok", "ts": 1798631955.8336346, "duration_ms": 3.283, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "tokens", "outcome": "ok", "ts": 1798631955.8337672, "duration_ms": null, "input_tokens": 496, "output_tokens": 87, "token_source": "local_estimate"}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "search_docs", "outcome": "started", "ts": 1798631955.8338099, "duration_ms": null, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "retriever", "outcome": "started", "ts": 1798631955.8338354, "duration_ms": null}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "retriever", "outcome": "ok", "ts": 1798631955.8348196, "duration_ms": 0.985}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "search_docs", "outcome": "ok", "ts": 1798631955.8348677, "duration_ms": 1.059, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "calculator", "outcome": "started", "ts": 1798631955.8349538, "duration_ms": null, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "calculator", "outcome": "ok", "ts": 1798631955.8355956, "duration_ms": 0.643, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "model", "outcome": "started", "ts": 1798631955.835986, "duration_ms": null, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "model", "outcome": "ok", "ts": 1798631955.8363674, "duration_ms": 0.382, "attempt": 1}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "tokens", "outcome": "ok", "ts": 1798631955.8364394, "duration_ms": null, "input_tokens": 857, "output_tokens": 33, "token_source": "local_estimate"}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "validation", "outcome": "ok", "ts": 1798631955.8365362, "duration_ms": null, "citations": 1, "refused": false}
+{"request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531", "step": "request", "outcome": "ok", "ts": 1798631955.8365824, "duration_ms": 16.654, "hops": 4}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "model", "outcome": "started", "ts": 1798631955.8545954, "duration_ms": null, "attempt": 1}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "model", "outcome": "ok", "ts": 1798631955.8555663, "duration_ms": 0.973, "attempt": 1}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "tokens", "outcome": "ok", "ts": 1798631955.8556516, "duration_ms": null, "input_tokens": 479, "output_tokens": 45, "token_source": "local_estimate"}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "search_docs", "outcome": "started", "ts": 1798631955.8556778, "duration_ms": null, "attempt": 1}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "retriever", "outcome": "started", "ts": 1798631955.8557112, "duration_ms": null}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "retriever", "outcome": "ok", "ts": 1798631955.856577, "duration_ms": 0.867}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "search_docs", "outcome": "ok", "ts": 1798631955.8566256, "duration_ms": 0.949, "attempt": 1}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "model", "outcome": "started", "ts": 1798631955.8569407, "duration_ms": null, "attempt": 1}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "model", "outcome": "ok", "ts": 1798631955.857426, "duration_ms": 0.486, "attempt": 1}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "tokens", "outcome": "ok", "ts": 1798631955.8574958, "duration_ms": null, "input_tokens": 710, "output_tokens": 33, "token_source": "local_estimate"}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "validation", "outcome": "ok", "ts": 1798631955.8575585, "duration_ms": null, "citations": 1, "refused": false}
+{"request_id": "6e1f2c3c66324068863d75e61f6b946b", "step": "request", "outcome": "ok", "ts": 1798631955.857607, "duration_ms": 3.404, "hops": 3}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]

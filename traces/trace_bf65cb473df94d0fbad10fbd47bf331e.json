@@ -1,0 +1,104 @@
+{
+  "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+  "events": [
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798631894.5421996,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798631894.5426161,
+      "duration_ms": 0.417,
+      "attempt": 1
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798631894.5426774,
+      "duration_ms": null,
+      "input_tokens": 481,
+      "output_tokens": 45,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "search_docs",
+      "outcome": "started",
+      "ts": 1798631894.5427008,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "retriever",
+      "outcome": "started",
+      "ts": 1798631894.5427232,
+      "duration_ms": null
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "retriever",
+      "outcome": "ok",
+      "ts": 1798631894.5433927,
+      "duration_ms": 0.67
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "search_docs",
+      "outcome": "ok",
+      "ts": 1798631894.543428,
+      "duration_ms": 0.728,
+      "attempt": 1
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798631894.5436294,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798631894.5439525,
+      "duration_ms": 0.324,
+      "attempt": 1
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798631894.544014,
+      "duration_ms": null,
+      "input_tokens": 671,
+      "output_tokens": 28,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "validation",
+      "outcome": "ok",
+      "ts": 1798631894.5440571,
+      "duration_ms": null,
+      "citations": 0,
+      "refused": true
+    },
+    {
+      "request_id": "bf65cb473df94d0fbad10fbd47bf331e",
+      "step": "request",
+      "outcome": "ok",
+      "ts": 1798631894.544091,
+      "duration_ms": 2.076,
+      "hops": 3
+    }
+  ]
+}

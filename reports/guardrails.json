@@ -1,0 +1,30 @@
+{
+  "failures": [
+    {
+      "code": "STEP_LIMIT",
+      "request_id": "06b9bf75cd6e4d1ba84f751ffa2e3774"
+    },
+    {
+      "code": "TIMEOUT",
+      "request_id": "89a64968d44e4e1fb1fd392ba36d79fe"
+    },
+    {
+      "code": "INPUT_BUDGET",
+      "request_id": "f80cf47f6199466785b77c3e8de1343f"
+    },
+    {
+      "code": "OUTPUT_BUDGET",
+      "request_id": "cf1477dfe77e44e6b11296f09e326f57"
+    },
+    {
+      "code": "INVALID_OUTPUT",
+      "request_id": "9d07b3f12ba54224870e46aa2866d559"
+    }
+  ],
+  "retry_request": "ab011d8fd04b46ac940963e93252c803",
+  "redaction_verified": true,
+  "secret_scan": {
+    "files": 13,
+    "matches": 0
+  }
+}

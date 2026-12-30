@@ -1,0 +1,120 @@
+{
+  "request_id": "09350dffd63b412f85c091c9819c5699",
+  "events": [
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798631894.5243611,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798631894.5247946,
+      "duration_ms": 0.434,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798631894.524866,
+      "duration_ms": null,
+      "input_tokens": 489,
+      "output_tokens": 84,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "search_docs",
+      "outcome": "started",
+      "ts": 1798631894.5248904,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "retriever",
+      "outcome": "started",
+      "ts": 1798631894.524912,
+      "duration_ms": null
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "retriever",
+      "outcome": "ok",
+      "ts": 1798631894.5256104,
+      "duration_ms": 0.699
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "search_docs",
+      "outcome": "ok",
+      "ts": 1798631894.525646,
+      "duration_ms": 0.757,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "calculator",
+      "outcome": "started",
+      "ts": 1798631894.5257115,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "calculator",
+      "outcome": "ok",
+      "ts": 1798631894.5261142,
+      "duration_ms": 0.404,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798631894.5263796,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798631894.5267253,
+      "duration_ms": 0.347,
+      "attempt": 1
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798631894.5267832,
+      "duration_ms": null,
+      "input_tokens": 836,
+      "output_tokens": 33,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "validation",
+      "outcome": "ok",
+      "ts": 1798631894.5268412,
+      "duration_ms": null,
+      "citations": 1,
+      "refused": false
+    },
+    {
+      "request_id": "09350dffd63b412f85c091c9819c5699",
+      "step": "request",
+      "outcome": "ok",
+      "ts": 1798631894.526878,
+      "duration_ms": 2.708,
+      "hops": 4
+    }
+  ]
+}

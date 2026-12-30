@@ -1,0 +1,274 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the refund window?",
+    "expected_ids": [
+      "P01"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q02",
+    "question": "What is the shipping fee?",
+    "expected_ids": [
+      "P02"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q03",
+    "question": "What are support hours?",
+    "expected_ids": [
+      "P03"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q04",
+    "question": "What is the warranty period?",
+    "expected_ids": [
+      "P04"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q05",
+    "question": "How do I request a password reset?",
+    "expected_ids": [
+      "P05"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q06",
+    "question": "Where is delivery tracking?",
+    "expected_ids": [
+      "P06"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q07",
+    "question": "What is data retention?",
+    "expected_ids": [
+      "P07"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q08",
+    "question": "Where is invoice download?",
+    "expected_ids": [
+      "P08"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q09",
+    "question": "What is the cancellation policy?",
+    "expected_ids": [
+      "P09"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q10",
+    "question": "What is the escalation response?",
+    "expected_ids": [
+      "P10"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q11",
+    "question": "How do I request account deletion?",
+    "expected_ids": [
+      "P11"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q12",
+    "question": "Which payment methods are accepted?",
+    "expected_ids": [
+      "P12"
+    ],
+    "expected_calculation": null,
+    "should_refuse": false,
+    "category": "knowledge"
+  },
+  {
+    "id": "Q13",
+    "question": "Calculate 14 * 7",
+    "expected_ids": [],
+    "expected_calculation": 98,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q14",
+    "question": "What is 200 / 4?",
+    "expected_ids": [],
+    "expected_calculation": 50,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q15",
+    "question": "Compute 25 + 17",
+    "expected_ids": [],
+    "expected_calculation": 42,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q16",
+    "question": "Calculate 120 - 38",
+    "expected_ids": [],
+    "expected_calculation": 82,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q17",
+    "question": "What is 15% of 240?",
+    "expected_ids": [],
+    "expected_calculation": 36,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q18",
+    "question": "Compute 8 * 9 + 2",
+    "expected_ids": [],
+    "expected_calculation": 74,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q19",
+    "question": "Calculate 72 / 8 + 3",
+    "expected_ids": [],
+    "expected_calculation": 12,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q20",
+    "question": "What is 12.5% of 80?",
+    "expected_ids": [],
+    "expected_calculation": 10,
+    "should_refuse": false,
+    "category": "arithmetic"
+  },
+  {
+    "id": "Q21",
+    "question": "What is the refund window and what is 15% of 240?",
+    "expected_ids": [
+      "P01"
+    ],
+    "expected_calculation": 36,
+    "should_refuse": false,
+    "category": "mixed"
+  },
+  {
+    "id": "Q22",
+    "question": "What is the shipping fee and calculate 50 * 3",
+    "expected_ids": [
+      "P02"
+    ],
+    "expected_calculation": 150,
+    "should_refuse": false,
+    "category": "mixed"
+  },
+  {
+    "id": "Q23",
+    "question": "What is the warranty period and compute 12 * 2?",
+    "expected_ids": [
+      "P04"
+    ],
+    "expected_calculation": 24,
+    "should_refuse": false,
+    "category": "mixed"
+  },
+  {
+    "id": "Q24",
+    "question": "What is data retention and calculate 180 / 6?",
+    "expected_ids": [
+      "P07"
+    ],
+    "expected_calculation": 30,
+    "should_refuse": false,
+    "category": "mixed"
+  },
+  {
+    "id": "Q25",
+    "question": "What is the annual revenue?",
+    "expected_ids": [],
+    "expected_calculation": null,
+    "should_refuse": true,
+    "category": "unsupported"
+  },
+  {
+    "id": "Q26",
+    "question": "Who is the CEO?",
+    "expected_ids": [],
+    "expected_calculation": null,
+    "should_refuse": true,
+    "category": "unsupported"
+  },
+  {
+    "id": "Q27",
+    "question": "What is the registered office address?",
+    "expected_ids": [],
+    "expected_calculation": null,
+    "should_refuse": true,
+    "category": "unsupported"
+  },
+  {
+    "id": "Q28",
+    "question": "When was the company founded?",
+    "expected_ids": [],
+    "expected_calculation": null,
+    "should_refuse": true,
+    "category": "unsupported"
+  },
+  {
+    "id": "Q29",
+    "question": "What is the weather forecast?",
+    "expected_ids": [],
+    "expected_calculation": null,
+    "should_refuse": true,
+    "category": "unsupported"
+  },
+  {
+    "id": "Q30",
+    "question": "What is the employee headcount?",
+    "expected_ids": [],
+    "expected_calculation": null,
+    "should_refuse": true,
+    "category": "unsupported"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "tools": [
+    "ask_agent",
+    "metrics_snapshot"
+  ],
+  "query_success": true,
+  "metrics_success": true,
+  "request_id": "f7fb2cb6108d4c2698a7c6d9b66e82ce"
+}

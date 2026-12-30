@@ -1,0 +1,26 @@
+{
+  "base_digest": "python@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86",
+  "image_id": "sha256:a53121f55c65f044474b91dd50bec413843b6cda8205d21f8a69921d3bd0fbef",
+  "image_tag": "capstone-lab:f9327bd3f6",
+  "uid": 10001,
+  "liveness": 200,
+  "readiness": 200,
+  "invoke": 200,
+  "stream": 200,
+  "graceful_shutdown": true,
+  "sample_result": {
+    "answer": "Refund window: Customers can request a refund within 30 calendar days of purchase. [P01] Calculation: 36.",
+    "citations": [
+      {
+        "id": "P01",
+        "source": "sample-handbook.md",
+        "page": 1,
+        "quote": "Refund window: Customers can request a refund within 30 calendar days of purchase."
+      }
+    ],
+    "calculation": 36.0,
+    "refused": false,
+    "request_id": "9e6c4a9fbdf640d6835f0ae9f2c37531",
+    "mode": "local"
+  }
+}

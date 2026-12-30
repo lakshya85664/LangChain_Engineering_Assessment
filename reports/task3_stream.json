@@ -1,0 +1,167 @@
+{
+  "events": [
+    {
+      "event": "step",
+      "data": {
+        "step": "model",
+        "status": "started",
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc"
+      }
+    },
+    {
+      "event": "step",
+      "data": {
+        "step": "model",
+        "status": "ok",
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc"
+      }
+    },
+    {
+      "event": "step",
+      "data": {
+        "step": "search_docs",
+        "status": "started",
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc"
+      }
+    },
+    {
+      "event": "step",
+      "data": {
+        "step": "search_docs",
+        "status": "ok",
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc"
+      }
+    },
+    {
+      "event": "step",
+      "data": {
+        "step": "model",
+        "status": "started",
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc"
+      }
+    },
+    {
+      "event": "step",
+      "data": {
+        "step": "model",
+        "status": "ok",
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": "Shipping"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " fee"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": ":"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " Standard"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " shipping"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " costs"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " "
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": "50"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " INR"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " per"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " order"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": " ["
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": "P"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": "02"
+      }
+    },
+    {
+      "event": "delta",
+      "data": {
+        "text": "]"
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "answer": "Shipping fee: Standard shipping costs 50 INR per order. [P02]",
+        "citations": [
+          {
+            "id": "P02",
+            "source": "sample-handbook.md",
+            "page": 2,
+            "quote": "Shipping fee: Standard shipping costs 50 INR per order."
+          }
+        ],
+        "calculation": null,
+        "refused": false,
+        "request_id": "e7b25edb13874cd4a9efa3b2a6fe7bbc",
+        "mode": "local"
+      }
+    }
+  ],
+  "validated_done": true
+}

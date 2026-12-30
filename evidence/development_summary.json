@@ -1,0 +1,22 @@
+{
+  "environment": "Linux Python 3.12.16 isolated virtual environment; exact pinned direct requirements",
+  "pip_check": "No broken requirements found.",
+  "pytest": "38 passed in 1.63s",
+  "evaluation": {
+    "mode": "local",
+    "passed": 30,
+    "total": 30,
+    "mean_latency_ms": 2.15,
+    "p95_latency_ms": 2.806
+  },
+  "mcp": {
+    "query_success": true,
+    "metrics_success": true
+  },
+  "alert": {
+    "before": false,
+    "after": true
+  },
+  "live_openai": "not executed",
+  "docker": "not executed (Docker CLI unavailable)"
+}

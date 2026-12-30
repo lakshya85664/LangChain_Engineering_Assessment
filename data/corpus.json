@@ -1,0 +1,14 @@
+[
+{"id":"P01","source":"sample-handbook.md","page":1,"text":"Refund window: Customers can request a refund within 30 calendar days of purchase."},
+{"id":"P02","source":"sample-handbook.md","page":2,"text":"Shipping fee: Standard shipping costs 50 INR per order."},
+{"id":"P03","source":"sample-handbook.md","page":3,"text":"Support hours: Customer support operates Monday to Friday, 9 AM to 6 PM IST."},
+{"id":"P04","source":"sample-handbook.md","page":4,"text":"Warranty period: Hardware products include a 12-month warranty."},
+{"id":"P05","source":"sample-handbook.md","page":5,"text":"Password reset: Use the account recovery page to request a reset link."},
+{"id":"P06","source":"sample-handbook.md","page":6,"text":"Delivery tracking: Tracking numbers are available in the order history."},
+{"id":"P07","source":"sample-handbook.md","page":7,"text":"Data retention: Closed support tickets are retained for 180 days."},
+{"id":"P08","source":"sample-handbook.md","page":8,"text":"Invoice download: Download invoices from the billing section of the account."},
+{"id":"P09","source":"sample-handbook.md","page":9,"text":"Cancellation policy: Orders can be cancelled before dispatch."},
+{"id":"P10","source":"sample-handbook.md","page":10,"text":"Escalation response: Escalated support tickets receive a response within two business days."},
+{"id":"P11","source":"sample-handbook.md","page":11,"text":"Account deletion: Submit an account deletion request using the privacy settings page."},
+{"id":"P12","source":"sample-handbook.md","page":12,"text":"Payment methods: Credit cards, debit cards and UPI are accepted."}
+]

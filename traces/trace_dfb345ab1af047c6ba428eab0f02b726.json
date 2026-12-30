@@ -1,0 +1,94 @@
+{
+  "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+  "events": [
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798631894.085704,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798631894.0866706,
+      "duration_ms": 0.971,
+      "attempt": 1
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798631894.0868132,
+      "duration_ms": null,
+      "input_tokens": 481,
+      "output_tokens": 76,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "search_docs",
+      "outcome": "started",
+      "ts": 1798631894.0868464,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "retriever",
+      "outcome": "started",
+      "ts": 1798631894.0868776,
+      "duration_ms": null
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "retriever",
+      "outcome": "ok",
+      "ts": 1798631894.0880406,
+      "duration_ms": 1.164
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "search_docs",
+      "outcome": "ok",
+      "ts": 1798631894.088087,
+      "duration_ms": 1.241,
+      "attempt": 1
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "calculator",
+      "outcome": "started",
+      "ts": 1798631894.0881908,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "calculator",
+      "outcome": "error",
+      "ts": 1798631894.0887167,
+      "duration_ms": 0.527,
+      "attempt": 1,
+      "code": "INVALID_EXPRESSION"
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798631894.0887778,
+      "duration_ms": null,
+      "code": "INVALID_EXPRESSION"
+    },
+    {
+      "request_id": "dfb345ab1af047c6ba428eab0f02b726",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798631894.0888019,
+      "duration_ms": 3.793,
+      "hops": 3
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "request_id": "cf1477dfe77e44e6b11296f09e326f57",
+  "events": [
+    {
+      "request_id": "cf1477dfe77e44e6b11296f09e326f57",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798631894.159693,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "cf1477dfe77e44e6b11296f09e326f57",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798631894.160509,
+      "duration_ms": 0.819,
+      "attempt": 1
+    },
+    {
+      "request_id": "cf1477dfe77e44e6b11296f09e326f57",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798631894.16061,
+      "duration_ms": null,
+      "input_tokens": 479,
+      "output_tokens": 41,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "cf1477dfe77e44e6b11296f09e326f57",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798631894.1606538,
+      "duration_ms": null,
+      "code": "OUTPUT_BUDGET"
+    },
+    {
+      "request_id": "cf1477dfe77e44e6b11296f09e326f57",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798631894.1606858,
+      "duration_ms": 1.437,
+      "hops": 1
+    }
+  ]
+}

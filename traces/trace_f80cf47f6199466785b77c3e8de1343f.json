@@ -1,0 +1,21 @@
+{
+  "request_id": "f80cf47f6199466785b77c3e8de1343f",
+  "events": [
+    {
+      "request_id": "f80cf47f6199466785b77c3e8de1343f",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798631894.1538267,
+      "duration_ms": null,
+      "code": "INPUT_BUDGET"
+    },
+    {
+      "request_id": "f80cf47f6199466785b77c3e8de1343f",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798631894.153917,
+      "duration_ms": 0.278,
+      "hops": 0
+    }
+  ]
+}

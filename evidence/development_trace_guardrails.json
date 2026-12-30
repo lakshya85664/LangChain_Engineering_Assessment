@@ -1,0 +1,47 @@
+{
+  "request_id": "28777a4085804f1f904dd5e881559a93",
+  "events": [
+    {
+      "request_id": "28777a4085804f1f904dd5e881559a93",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798630690.3364854,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "28777a4085804f1f904dd5e881559a93",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798630690.336907,
+      "duration_ms": 0.422,
+      "attempt": 1
+    },
+    {
+      "request_id": "28777a4085804f1f904dd5e881559a93",
+      "step": "tokens",
+      "outcome": "ok",
+      "ts": 1798630690.3369572,
+      "duration_ms": null,
+      "input_tokens": 477,
+      "output_tokens": 41,
+      "token_source": "local_estimate"
+    },
+    {
+      "request_id": "28777a4085804f1f904dd5e881559a93",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798630690.3369815,
+      "duration_ms": null,
+      "code": "STEP_LIMIT"
+    },
+    {
+      "request_id": "28777a4085804f1f904dd5e881559a93",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798630690.336989,
+      "duration_ms": 0.756,
+      "hops": 1
+    }
+  ]
+}

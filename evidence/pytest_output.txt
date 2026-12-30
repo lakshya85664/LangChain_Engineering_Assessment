@@ -1,0 +1,47 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.2.0, pluggy-1.7.0 -- E:\Tayana_Projects\Langchain_For_Agent_Engineering\LangChain_Engineering_Assessment\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Tayana_Projects\Langchain_For_Agent_Engineering\LangChain_Engineering_Assessment
+plugins: anyio-4.17.0, langsmith-0.18.4
+collecting ... collected 38 items
+
+tests/test_capstone.py::test_mixed PASSED                                [  2%]
+tests/test_capstone.py::test_refusal PASSED                              [  5%]
+tests/test_capstone.py::test_math_only PASSED                            [  7%]
+tests/test_capstone.py::test_unsafe_math[__import__('os')] PASSED        [ 10%]
+tests/test_capstone.py::test_unsafe_math[2**100] PASSED                  [ 13%]
+tests/test_capstone.py::test_unsafe_math[1/0] PASSED                     [ 15%]
+tests/test_capstone.py::test_unsafe_math[[1,2]] PASSED                   [ 18%]
+tests/test_capstone.py::test_unsafe_math[1e100] PASSED                   [ 21%]
+tests/test_capstone.py::test_unsafe_math[True] PASSED                    [ 23%]
+tests/test_capstone.py::test_math PASSED                                 [ 26%]
+tests/test_capstone.py::test_api_success PASSED                          [ 28%]
+tests/test_capstone.py::test_bad_schema[body0] PASSED                    [ 31%]
+tests/test_capstone.py::test_bad_schema[body1] PASSED                    [ 34%]
+tests/test_capstone.py::test_bad_schema[body2] PASSED                    [ 36%]
+tests/test_capstone.py::test_bad_schema[body3] PASSED                    [ 39%]
+tests/test_capstone.py::test_bad_schema[body4] PASSED                    [ 42%]
+tests/test_capstone.py::test_sse PASSED                                  [ 44%]
+tests/test_capstone.py::test_sse_error PASSED                            [ 47%]
+tests/test_capstone.py::test_body_limit PASSED                           [ 50%]
+tests/test_capstone.py::test_rate_limit PASSED                           [ 52%]
+tests/test_capstone.py::test_timeout PASSED                              [ 55%]
+tests/test_capstone.py::test_retry PASSED                                [ 57%]
+tests/test_capstone.py::test_retry_cap PASSED                            [ 60%]
+tests/test_capstone.py::test_steps PASSED                                [ 63%]
+tests/test_capstone.py::test_input_budget PASSED                         [ 65%]
+tests/test_capstone.py::test_output_budget PASSED                        [ 68%]
+tests/test_capstone.py::test_invalid_output PASSED                       [ 71%]
+tests/test_capstone.py::test_fabricated_citation PASSED                  [ 73%]
+tests/test_capstone.py::test_missing_credentials PASSED                  [ 76%]
+tests/test_capstone.py::test_alert PASSED                                [ 78%]
+tests/test_capstone.py::test_redaction PASSED                            [ 81%]
+tests/test_capstone.py::test_bad_corpus PASSED                           [ 84%]
+tests/test_capstone.py::test_evaluation_rejects_wrong_citation PASSED    [ 86%]
+tests/test_capstone.py::test_docker_contract PASSED                      [ 89%]
+tests/test_capstone.py::test_readiness_failure PASSED                    [ 92%]
+tests/test_capstone.py::test_partial_heading_refusal PASSED              [ 94%]
+tests/test_capstone.py::test_unknown_tool PASSED                         [ 97%]
+tests/test_capstone.py::test_request_deadline PASSED                     [100%]
+
+============================= 38 passed in 2.04s ==============================

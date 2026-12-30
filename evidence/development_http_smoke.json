@@ -1,0 +1,7 @@
+{
+  "invoke": 200,
+  "stream": 200,
+  "validation": 422,
+  "ready": 200,
+  "stream_body": "event: step\ndata: {\"step\": \"model\", \"status\": \"started\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"model\", \"status\": \"ok\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"search_docs\", \"status\": \"started\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"search_docs\", \"status\": \"ok\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"calculator\", \"status\": \"started\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"calculator\", \"status\": \"ok\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"model\", \"status\": \"started\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: step\ndata: {\"step\": \"model\", \"status\": \"ok\", \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\"}\n\nevent: delta\ndata: {\"text\": \"Calculation\"}\n\nevent: delta\ndata: {\"text\": \":\"}\n\nevent: delta\ndata: {\"text\": \" \"}\n\nevent: delta\ndata: {\"text\": \"7\"}\n\nevent: delta\ndata: {\"text\": \".\"}\n\nevent: done\ndata: {\"answer\": \"Calculation: 7.\", \"citations\": [], \"calculation\": 7.0, \"refused\": false, \"request_id\": \"1be6a1f1599046c2a6bc11f4287e072f\", \"mode\": \"local\"}\n\n"
+}

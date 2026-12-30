@@ -1,0 +1,40 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.24kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 134B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/python@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 44.68kB 0.1s done
+#5 DONE 0.1s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/6] RUN python -m pip install --no-cache-dir -r requirements.txt     && mkdir -p /app/traces /app/tokenizer     && python -c "import tiktoken; tiktoken.get_encoding('o200k_base')"     && groupadd --gid 10001 appgroup     && useradd --uid 10001 --gid 10001 --no-create-home appuser     && chown -R 10001:10001 /app/traces /app/tokenizer
+#8 CACHED
+
+#9 [5/6] COPY src /app/src
+#9 DONE 0.0s
+
+#10 [6/6] COPY data /app/data
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 writing image sha256:a53121f55c65f044474b91dd50bec413843b6cda8205d21f8a69921d3bd0fbef done
+#11 naming to docker.io/library/capstone-lab:f9327bd3f6 done
+#11 DONE 0.1s
